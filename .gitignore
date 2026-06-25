@@ -1,0 +1,17 @@
+venv/
+data/
+outputs/
+
+__pycache__/
+*.pyc
+
+.env
+.ipynb_checkpoints/
+.vscode/
+
+*.pkl
+*.joblib
+*.npy
+*.h5
+*.pt
+*.pth

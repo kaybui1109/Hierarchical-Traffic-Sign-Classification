@@ -1,0 +1,28 @@
+# Core
+numpy
+pandas
+scipy
+
+# Image processing
+opencv-contrib-python
+Pillow
+scikit-image
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Progress bar
+tqdm
+
+# Notebook support
+jupyter
+notebook
+
+# Export reports
+openpyxl
